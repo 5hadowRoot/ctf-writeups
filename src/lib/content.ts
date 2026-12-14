@@ -51,6 +51,7 @@ export interface AchievementEntry {
   rank: string;
   date: string;
   description: string;
+  certificate?: string;
   draft: boolean;
 }
 
