@@ -1,8 +1,7 @@
-
 ---
-competition: "TUCTF 2026"
-rank: "67th Overall · 22nd in Other Bracket"
-date: "2026-12-14"
-description: "Competed as a member of FL4GHUN73RS. Our team secured 67th place overall and 22nd place in the Other bracket."
+competition: "TUCTF"
+rank: "Overall 66 & Others 22"
+date: "2026-11-01"
+description: "Competed in TUCTF with team FL4GHUN73RS, finishing 66th overall and 22nd in the Others category."
 draft: false
 ---
