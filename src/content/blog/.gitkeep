@@ -1,0 +1,2 @@
+# Keep this directory in Git. Add each new article as:
+# src/content/blog/<slug>.md
