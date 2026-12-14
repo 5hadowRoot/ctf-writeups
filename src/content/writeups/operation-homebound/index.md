@@ -1,3 +1,16 @@
+---
+title: "OPERATION HOMEBOUND — December Challenge"
+date: "2026-12-14"
+platform: "OSINTUK"
+category: "OSINT"
+summary: "A seven-challenge OSINT investigation walkthrough covering geolocation, image analysis, and open-source research."
+seoDescription: "Explore the OPERATION HOMEBOUND December OSINT challenge with a detailed walkthrough of its seven fictional CTF challenges."
+challengeDetails: "A fictional seven-part OSINT CTF challenge by OSINTUK."
+tags: ["OSINT", "OSINTUK", "Geolocation", "CTF"]
+flag: "osintuk{stratford}"
+references: []
+draft: false
+---
 # OPERATION HOMEBOUND — December Challenge
 
 
